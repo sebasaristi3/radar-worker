@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Radar: resultados con datos de negocios. Nunca se suben al repositorio.
+work/
+data/
+resultados/
+*.csv
+*.jsonl
+!tests/datos/*.csv
