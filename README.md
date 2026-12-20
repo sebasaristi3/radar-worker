@@ -7,6 +7,10 @@ contactes uno por uno.
 
 Corre en GitHub Actions con un botón. No necesita servidor, Docker en tu PC ni Railway.
 
+> **Hay dos modos en este repositorio.** Lo de abajo es el modo de GitHub Actions + hoja de
+> Google, para tu propia prospección. El **worker de Radar** (Railway + Supabase, para la
+> herramienta con usuarios) vive en `app/` y se explica en [docs/worker.md](docs/worker.md).
+
 ## Qué hace cada búsqueda
 
 1. gosom busca en Maps lo que escribas (por ejemplo `comidas rápidas en Laureles Medellín`).
